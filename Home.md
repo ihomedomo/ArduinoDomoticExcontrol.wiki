@@ -11,4 +11,4 @@ Que es eso te preguntaras?
 Pues es sencillo simplemente te descargas un programa lo instalas en Win Vista o superiores y crear tu Sketch automáticamente.
 http://domotica-arduino.es/domotica-arduino-v2-beta/
 
-![](http://domotica-arduino.es/domotica-arduino-v2-beta/)
+![](http://domotica-arduino.es/wp-content/uploads/2014/09/configurador-win.jpg)
